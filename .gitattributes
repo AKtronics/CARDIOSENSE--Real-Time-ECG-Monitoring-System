@@ -1,2 +1,4 @@
-*.h linguist-language=C
-*.c linguist-language=C
+Firmware/**/*.c linguist-language=C
+Firmware/**/*.h linguist-language=C
+Firmware/**/*.c linguist-vendored=false
+Firmware/**/*.h linguist-vendored=false
